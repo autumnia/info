@@ -1,6 +1,5 @@
 
-# IDS ( Intrusion Detect System )
-
+# IDS ( Intrusion Detection System )
 
 ## 종류
 ```
