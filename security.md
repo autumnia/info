@@ -54,5 +54,12 @@ Network based IDS
   Ping: alert icmp any any -> any any ( msg: "ping detected": sid: 1000001; ) 
 
   FTP 로그인 시도 탐지
-  alert tcp any -> any 21 ( msg: "FTP Login Attempt": sid: 1000002; ) 
+  alert tcp any any -> any 21 ( msg: "FTP Login Attempt": sid: 1000002; ) 
+
+  DNS 요청 탐지
+  alert udp any any-> any 53 ( msg: "DNS query Dectected": sid: 1000002; ) 
+
+  포트스캔 탐지
+  alert tcp any any-> any any ( flags::S; 'msg: "DNS query Dectected": sid: 1000002; ) 
+  
 ```
