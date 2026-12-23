@@ -61,5 +61,9 @@ Network based IDS
 
   포트스캔 탐지
   alert tcp any any-> any any ( flags::S; 'msg: "Port Scan Dectected": sid: 1000004; ) 
-  
+```
+
+### 규칙 테스트 실행
+```
+  snort -c /etc/snort/snort.conf -A console   <= 탐지된 이벤트가 콘솔 및 로그 파일에 출력
 ```
