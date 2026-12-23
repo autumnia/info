@@ -46,5 +46,13 @@ Network based IDS
 ### 설정파일구조
 ```
   output alert_fast: alerts.txt
-  
+```
+
+### 규칙의 기본구조
+```
+  Ping 탐지 규칙
+  Ping: alert icmp any any -> any any ( msg: "ping detected": sid: 1000001; ) 
+
+  FTP 로그인 시도 탐지
+  alert tcp any -> any 21 ( msg: "FTP Login Attempt": sid: 1000002; ) 
 ```
