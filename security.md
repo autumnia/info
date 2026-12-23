@@ -25,3 +25,13 @@ Network based IDS
   Zeek      : 네트워크 분석 중심
 ```
 
+## Snort 설치
+```
+  sudo apt update
+  sudo apt install snort
+
+  Sniffer Mode      : snort -v
+  Packet Logger Mode: snort -dev -l ./log
+
+  
+```
