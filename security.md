@@ -60,6 +60,6 @@ Network based IDS
   alert udp any any-> any 53 ( msg: "DNS query Dectected": sid: 1000003; ) 
 
   포트스캔 탐지
-  alert tcp any any-> any any ( flags::S; 'msg: "DNS query Dectected": sid: 1000004; ) 
+  alert tcp any any-> any any ( flags::S; 'msg: "Port Scan Dectected": sid: 1000004; ) 
   
 ```
