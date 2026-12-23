@@ -26,6 +26,12 @@ Network based IDS
 ```
 
 ## Snort 
+### 장단점
+```
+ 장점: 무료, 교육용, 자유로운 커스터마이징
+ 단점: 대규모 네트워크에서 성능저하,  규칙이 최신 상태로 유지되야함, 설정 잘못시 오류발생 가능
+```
+
 ### 설치
 ```
   sudo apt update
@@ -66,4 +72,7 @@ Network based IDS
 ### 규칙 테스트 실행
 ```
   snort -c /etc/snort/snort.conf -A console   <= 탐지된 이벤트가 콘솔 및 로그 파일에 출력
+
+  ping 8.8.8.8
+  nmap -sS 192.168.1.1
 ```
