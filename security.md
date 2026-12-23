@@ -41,8 +41,10 @@ Network based IDS
   var EXTERNAL_NET any
 
   include $RULE_PATH/local.rules
-
-  
 ```
 
-
+### 설정파일구조
+```
+  output alert_fast: alerts.txt
+  
+```
