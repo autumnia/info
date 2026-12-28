@@ -3,8 +3,8 @@
 
 ## 종류
 ```
-Host based IDS
-Network based IDS
+HIDS ( Host based IDS )
+NIDS ( Network based IDS )
 ```
 
 ## 방식
