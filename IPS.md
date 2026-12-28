@@ -3,7 +3,8 @@
 
 ## 종류
 ```
-Network based IPS
+HIPS ( Host based IPS )
+NIPS ( Network based IPS )
 ```
 
 ## 방식
