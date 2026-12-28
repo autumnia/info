@@ -31,5 +31,6 @@ NIPS ( Network based IPS )
   sudo apt update
   sudo apt install snort
 
+  /etc/snort/snort.config
   
 ```
