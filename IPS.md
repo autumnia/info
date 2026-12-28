@@ -25,3 +25,11 @@ NIPS ( Network based IPS )
   Cisco Firepower    : 통합보안 솔루
   Palo Alto Networks : 머신런닝 기
 ```
+
+## 설치
+```
+  sudo apt update
+  sudo apt install snort
+
+  
+```
