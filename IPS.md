@@ -17,3 +17,11 @@ NIPS ( Network based IPS )
 ```
 데이터수집 ==> 분석 ==> 탐지 ==> 경고 및 대응
 ```
+
+## 툴 종류
+```
+  Snort IPS          : 오픈소스 기반 IPS   
+  Suricata           : 고성능 네트워크기반  IPS
+  Cisco Firepower    : 통합보안 솔루
+  Palo Alto Networks : 머신런닝 기
+```
